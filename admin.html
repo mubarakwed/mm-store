@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - MM Store</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="logo">
+            <h1>🛒 MM Store Admin</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="orders.html">Orders</a></li>
+                <li><a href="admin.html">Admin</a></li>
+                <li id="authLink"><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Admin Section -->
+    <section class="admin-section">
+        <h2>Product Management</h2>
+
+        <!-- Add Product Form -->
+        <div class="admin-container">
+            <h3>Add New Product</h3>
+            <form id="addProductForm">
+                <div class="form-group">
+                    <label for="productName">Product Name</label>
+                    <input type="text" id="productName" placeholder="e.g. iPhone 15 Pro" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="productPrice">Price ($)</label>
+                    <input type="number" id="productPrice" step="0.01" placeholder="e.g. 999.99" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="productImage">Image URL</label>
+                    <input type="text" id="productImage" placeholder="https://example.com/image.jpg" required>
+                    <small style="color: #666; display: block; margin-top: 0.5rem;">
+                        Tip: Use image URLs from sites like Unsplash. Example: https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=500
+                    </small>
+                </div>
+
+                <button type="submit" class="admin-btn">Add Product</button>
+            </form>
+        </div>
+
+        <!-- Products List -->
+        <div class="admin-container">
+            <h3>Manage Products</h3>
+            <div id="adminProductsList">
+                <p style="text-align: center; color: #666;">Loading products...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2026 MM Store. All rights reserved.</p>
+    </footer>
+
+    <script src="js/admin.js"></script>
+</body>
+</html>

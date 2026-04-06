@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Products - MM Store</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="logo">
+            <h1>🛒 MM Store</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="orders.html">Orders</a></li>
+                <li id="authLink"><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Products Section -->
+    <section class="products">
+        <h2>All Products</h2>
+        <p style="text-align: center; color: #666; margin-bottom: 2rem;">Browse our complete collection of amazing products!</p>
+        
+        <div class="product-grid">
+            <!-- Products will be loaded here dynamically from the backend -->
+            <p style="text-align: center; color: #666; grid-column: 1/-1;">Loading products...</p>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2026 MM Store. All rights reserved.</p>
+    </footer>
+
+    <script src="js/products.js"></script>
+</body>
+</html>
