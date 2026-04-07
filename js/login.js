@@ -1,5 +1,5 @@
 // API URL
-const API_URL = 'http://localhost:8080/api/login';
+const API_URL = 'https://mm-store-backend.onrender.com/api/login';
 
 // Get form element
 const loginForm = document.getElementById('loginForm');

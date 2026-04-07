@@ -1,5 +1,5 @@
 // API URL
-const API_URL = 'http://localhost:8080/api/products';
+const API_URL = 'https://mm-store-backend.onrender.com/api/products';
 
 // Check if user is logged in and update header
 function checkUserAuth() {

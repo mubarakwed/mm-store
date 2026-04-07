@@ -1,5 +1,5 @@
 // API URLs
-const API_BASE = 'http://localhost:8080/api';
+const API_BASE = 'https://mm-store-backend.onrender.com/api';
 const PRODUCTS_API = `${API_BASE}/products`;
 const ADD_PRODUCT_API = `${API_BASE}/products/add`;
 const UPDATE_PRODUCT_API = `${API_BASE}/products/update`;

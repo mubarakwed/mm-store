@@ -1,5 +1,5 @@
 // API URL
-const API_URL = 'http://localhost:8080/api/register';
+const API_URL = 'https://mm-store-backend.onrender.com/api/register';
 
 // Get form element
 const registerForm = document.getElementById('registerForm');

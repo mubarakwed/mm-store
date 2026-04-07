@@ -1,6 +1,5 @@
 // API URL
-const CREATE_ORDER_API = 'http://localhost:8080/api/orders/create';
-
+const CREATE_ORDER_API = 'https://mm-store-backend.onrender.com/api/orders/create';
 // Get cart from localStorage
 function getCart() {
     const cart = localStorage.getItem('cart');
